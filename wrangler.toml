@@ -1,0 +1,8 @@
+name = "private-folio1"
+compatibility_date = "2024-04-01"
+pages_build_output_dir = ".vercel/output/static"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "portfolio-db"
+database_id = "5beac13f-af09-4799-96c4-856a687fab6b" # Will be filled by user during deployment
